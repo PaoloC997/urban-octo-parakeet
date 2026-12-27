@@ -23,6 +23,21 @@ for (const link of navPageLinks) {
 }
 
 if (navbarToggle && navbar) {
+  const languages = navbar.querySelector(".c-navbar__lang");
+  const contact = navbar.querySelector(".c-navbar__contact");
+  const mobile = window.matchMedia("(max-width: 82rem)");
+
+  const positionLanguages = () => {
+    if (mobile.matches) {
+      navbarToggle.before(languages);
+    } else {
+      contact.append(languages);
+    }
+  };
+
+  positionLanguages();
+  mobile.addEventListener("change", positionLanguages);
+
   const updateNavbarLabel = () => {
     const lang = document.documentElement.lang || "en";
     const isOpen = navbarToggle.getAttribute("aria-expanded") === "true";
