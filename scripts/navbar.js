@@ -13,7 +13,7 @@ const navbarLabels = {
   },
 };
 
-const currentPath = window.location.pathname.endsWith("/") ? "/index.html" : window.location.pathname;
+const currentPath = window.location.pathname;
 
 for (const link of navPageLinks) {
   if (link.pathname === currentPath) {

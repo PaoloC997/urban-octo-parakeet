@@ -1,4 +1,4 @@
 User-agent: *
-Disallow: /privacy.html
+Allow: /
 
-Sitemap: https://www.onobikeshop.com/sitemap.xml
+Sitemap: https://onobikeshop.com/sitemap.xml
