@@ -1152,8 +1152,8 @@ const contents = {
     es: "Política de privacidad",
   },
   "privacy-lead": {
-    en: "This website does not collect or store users' personal data and does not use cookies that are not necessary for its operation.",
-    es: "Esta página web no recoge ni almacena datos personales de los usuarios ni utiliza cookies no necesarias para su funcionamiento.",
+    en: "We remember your language in this browser and save your cookie choice for 180 days. Only if you accept do we load Google Tag Manager for analytics. Google Analytics may use cookies and online identifiers to measure visits and page views. You can withdraw consent at any time using Cookie settings in the footer.",
+    es: "Recordamos tu idioma en este navegador y guardamos tu elección de cookies durante 180 días. Solo si aceptas cargamos Google Tag Manager para analítica. Google Analytics puede usar cookies e identificadores en línea para medir visitas y páginas vistas. Puedes retirar tu consentimiento en cualquier momento desde Ajustes de cookies al pie de página.",
   },
   "privacy-legal-title": {
     en: "Ownership",
@@ -1168,8 +1168,8 @@ const contents = {
     es: "Datos y cookies",
   },
   "privacy-data-body": {
-    en: "This website does not collect or store users' personal data and does not use cookies that are not necessary for its operation.",
-    es: "Esta página web no recoge ni almacena datos personales de los usuarios ni utiliza cookies no necesarias para su funcionamiento.",
+    en: "We remember your language in this browser and save your cookie choice for 180 days. Only if you accept do we load Google Tag Manager for analytics. Google Analytics may use cookies and online identifiers to measure visits and page views. You can withdraw consent at any time using Cookie settings in the footer.",
+    es: "Recordamos tu idioma en este navegador y guardamos tu elección de cookies durante 180 días. Solo si aceptas cargamos Google Tag Manager para analítica. Google Analytics puede usar cookies e identificadores en línea para medir visitas y páginas vistas. Puedes retirar tu consentimiento en cualquier momento desde Ajustes de cookies al pie de página.",
   },
   // "privacy-purpose-title": {
   //   en: "Payment processing",

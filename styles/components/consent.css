@@ -1,0 +1,55 @@
+.cookie-settings {
+  padding: 0;
+  background: transparent;
+  border: 0;
+  color: inherit;
+  font: inherit;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.cookie-panel {
+  position: fixed;
+  z-index: 100;
+  bottom: 1rem;
+  left: 1rem;
+  right: 1rem;
+  max-width: 25rem;
+  max-height: 80vh;
+  overflow: auto;
+  padding: 1.25rem;
+  border: 1px solid var(--c-border);
+  border-radius: 1rem;
+  background: var(--c-bg);
+  color: var(--c-text);
+  box-shadow: 0 0.75rem 3rem #0008;
+  line-height: 1.5;
+}
+
+.cookie-panel p {
+  margin: 0 0 0.5rem;
+}
+
+.cookie-panel a {
+  color: var(--c-secondary-2);
+  text-decoration: underline;
+}
+
+.cookie-panel div {
+  display: flex;
+  flex-direction: row;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.cookie-panel button {
+  width: 50%;
+  min-height: 2.75rem;
+  border: 0;
+  border-radius: 0.625rem;
+  background: var(--c-secondary-2);
+  color: var(--c-bg);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
